@@ -1,23 +1,34 @@
-# OS and environment
-.DS_Store
-*.log
-*.env
-!.env-example
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+*.egg-info/
+dist/
+build/
 
-# Cache
-.ruff_cache/
-.mypy_cache/
-**/__pycache__/
+# ARC-AGI-3
+recordings/*.recording.jsonl  # recordings are large, keep out or add selectively
+logs.log
 
-# IDE settings
+# IDE
 .vscode/
+.idea/
+*.swp
+*.swo
 
-# Recordings
-recordings/*.recording.jsonl
-tests/recordings/*.recording.jsonl
-tests/recordings/not-a-recording.txt
+# OS
+.DS_Store
+Thumbs.db
 
-# Long-term memory
-memory.db
+# Secrets
+*.key
+*.pem
 
-environment_files/
+# Kaggle
+*.zip
