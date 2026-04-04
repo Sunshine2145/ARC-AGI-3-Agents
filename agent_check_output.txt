@@ -1,0 +1,32 @@
+Available agents:
+  ar25-e3c63847.heuristic.heuristic.e37c7d53-03a7-4c32-8156-b5e0b51eec9d.recording.jsonl
+  autotarget
+  bp35-0a0ad940.autotarget.autotarget.bbae625b-9edb-4707-9150-660eb88df2c4.recording.jsonl
+  bp35-0a0ad940.autotarget.autotarget.d8623422-0ce6-493e-9ac4-ea69e6c8ab72.recording.jsonl
+  bp35-0a0ad940.heuristic.heuristic.1883ae90-3e5a-4dab-9ddc-3ae90eab3986.recording.jsonl
+  bp35-0a0ad940.heuristic.heuristic.7bdacbb8-2619-42e4-8386-d894a11cd4e7.recording.jsonl
+  bp35-0a0ad940.heuristic.heuristic.ee058ccb-767b-4f5c-b3b4-90e1d21d4f69.recording.jsonl
+  cn04-65d47d14.heuristic.heuristic.ef7a99ca-3dbc-404d-9612-b7f1e7c969c9.recording.jsonl
+  fastllm
+  guidedllm
+  heuristic
+  langgraphfunc
+  langgraphrandom
+  langgraphtextonly
+  langgraphthinking
+  llm
+  ls20-9607627b.heuristic.heuristic.18235094-eeb4-4163-b733-5e19e45ad4fd.recording.jsonl
+  ls20-9607627b.heuristic.heuristic.1defb409-7c9e-48c2-906f-39b7238a4c1f.recording.jsonl
+  ls20-9607627b.heuristic.heuristic.cef372ab-b274-4580-8684-fde6e22c902d.recording.jsonl
+  ls20-9607627b.heuristic.heuristic.dca910a4-ff84-489d-800f-eda06426859a.recording.jsonl
+  ls20-9607627b.heuristic.heuristic.e01711f4-8b6e-4a07-b6f4-3a799d44feb8.recording.jsonl
+  ls20-9607627b.random.80.31afd876-8ac6-45fd-ab93-815cfaf1f6cc.recording.jsonl
+  multimodalllm
+  random
+  reasoningagent
+  reasoningllm
+  smolcodingagent
+  smolvisionagent
+
+'autotarget' in AVAILABLE_AGENTS: True
+AutoTarget class: <class 'agents.auto_target_agent.AutoTarget'>

@@ -1,0 +1,29 @@
+{
+  "results": [
+    {
+      "game": "bp35",
+      "expected": 15,
+      "detected": null,
+      "success": false,
+      "recording": "bp35-0a0ad940.autotarget.autotarget.bec8eb4d-3ab3-4bd1-bbe8-39df01a3784e.recording.jsonl",
+      "exit_code": 2
+    },
+    {
+      "game": "ls20",
+      "expected": 11,
+      "detected": null,
+      "success": false,
+      "recording": null,
+      "exit_code": 2
+    },
+    {
+      "game": "ar25",
+      "expected": 11,
+      "detected": null,
+      "success": false,
+      "recording": "ar25-e3c63847.autotarget.autotarget.83facea1-91bb-4d94-9a0d-dcd4f94159ea.recording.jsonl",
+      "exit_code": 2
+    }
+  ],
+  "timestamp": 1775278768.0131047
+}

@@ -1,0 +1,7 @@
+Detected target: 15
+Expected: 15
+Success: True
+
+Candidate scoring (rel_change weighted):
+  15: score=0.966, trend=0.93, Δ+6, rel=1.000
+  0: score=0.530, trend=0.97, Δ-6, rel=0.095

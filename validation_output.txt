@@ -1,0 +1,17 @@
+Detected target: 0
+Expected: 15
+Success: False
+
+Candidate scoring:
+  0: score=0.494, trend=0.97, Δ-6
+  15: score=0.480, trend=0.93, Δ+6
+
+All changed values:
+  10: Δ-377, init=1805, final=1428, dec_ratio=0.52, inc_ratio=0.07
+  5: Δ+215, init=1894, final=2109, dec_ratio=0.31, inc_ratio=0.28
+  14: Δ+126, init=147, final=273, dec_ratio=0.03, inc_ratio=0.07
+  3: Δ+36, init=178, final=214, dec_ratio=0.48, inc_ratio=0.10
+  0: Δ-6, init=63, final=57, dec_ratio=0.97, inc_ratio=0.03
+  15: Δ+6, init=1, final=7, dec_ratio=0.07, inc_ratio=0.93
+  9: Δ+0, init=6, final=6, dec_ratio=0.10, inc_ratio=0.07
+  11: Δ+0, init=2, final=2, dec_ratio=0.07, inc_ratio=0.03

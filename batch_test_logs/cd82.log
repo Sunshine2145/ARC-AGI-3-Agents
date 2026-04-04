@@ -1,0 +1,4 @@
+https://three.arcprize.org/api/games
+2026-04-03 23:41:29,363 | ERROR | Failed to connect to API server: HTTPSConnectionPool(host='three.arcprize.org', port=443): Read timed out. (read timeout=10)
+2026-04-03 23:41:29,364 | INFO | Game list: []
+2026-04-03 23:41:29,364 | ERROR | No games available to play. Check API connection or recording file.

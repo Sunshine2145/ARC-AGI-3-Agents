@@ -1,0 +1,19 @@
+Samples: 79 frames
+
+Value 5:
+  Mean of diffs: 0.3205
+  Std dev of diffs: 0.4667
+  Variance: 0.2178
+  Diffs (first 20): [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+
+Value 11:
+  Mean of diffs: -0.3205
+  Std dev of diffs: 0.4667
+  Variance: 0.2178
+  Diffs (first 20): [-1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1]
+
+Abs diff distribution:
+  5 unique steps: [0 1]
+  11 unique steps: [0 1]
+
+Mean abs step (smoothness): 5=0.321, 11=0.321

@@ -1,0 +1,57 @@
+https://three.arcprize.org/api/games
+2026-04-04 07:46:29,585 | INFO | Game list: ['bp35-0a0ad940']
+2026-04-04 07:46:30 | INFO | Successfully fetched 25 environment(s) from API
+2026-04-04 07:46:30,252 | INFO | Successfully fetched 25 environment(s) from API
+\U0001f587 AgentOps: [34mYou're on the agentops free plan \U0001f914[0m
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\logging\__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+UnicodeEncodeError: 'gbk' codec can't encode character '\U0001f914' in position 66: illegal multibyte sequence
+Call stack:
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 131, in run_async_auth
+    asyncio.run(self._fetch_auth_async(api_key))
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\windows_events.py", line 322, in run_forever
+    super().run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 99, in _fetch_auth_async
+    response = await self.api.v3.fetch_auth_token(api_key)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\api\versions\v3.py", line 57, in fetch_auth_token
+    logger.info(
+Message: "You're on the agentops free plan \U0001f914"
+Arguments: ()
+***** MAKING SCORECARD
+{"card_id":"5832b775-888f-436e-b18b-847ec47130f8"}
+
+{'card_id': '5832b775-888f-436e-b18b-847ec47130f8'}
+2026-04-04 07:46:31 | INFO | Created new scorecard: 5832b775-888f-436e-b18b-847ec47130f8
+2026-04-04 07:46:31,212 | INFO | Created new scorecard: 5832b775-888f-436e-b18b-847ec47130f8
+***** MAKING ALL AGENTS with card id: 5832b775-888f-436e-b18b-847ec47130f8
+2026-04-04 07:46:31 | INFO | Successfully fetched metadata for game bp35
+2026-04-04 07:46:31,845 | INFO | Successfully fetched metadata for game bp35
+2026-04-04 07:46:32 | INFO | Successfully reset game bp35-0a0ad940, guid=e1f21604-7f33-4776-88b3-07b34793ae98, scorecard_id=5832b775-888f-436e-b18b-847ec47130f8
+2026-04-04 07:46:32,621 | INFO | Successfully reset game bp35-0a0ad940, guid=e1f21604-7f33-4776-88b3-07b34793ae98, scorecard_id=5832b775-888f-436e-b18b-847ec47130f8
+2026-04-04 07:46:32,622 | INFO | created new recording for bp35-0a0ad940.autotarget.autotarget into recordings\bp35-0a0ad940.autotarget.autotarget.bec8eb4d-3ab3-4bd1-bbe8-39df01a3784e.recording.jsonl
+\U0001f587 AgentOps: [34mSession Replay for bp35-0a0ad940.autotarget.autotarget trace: https://app.agentops.ai/sessions?trace_id=1469a86263b6b497a2b5f0b0410b555b[0m
+2026-04-04 07:46:33,122 | INFO | bp35-0a0ad940 - ACTION4: count 0, levels completed 0, avg fps 0.0)
+2026-04-04 07:46:33,489 | INFO | bp35-0a0ad940 - ACTION1: count 1, levels completed 0, avg fps 1.16)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: ��-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00

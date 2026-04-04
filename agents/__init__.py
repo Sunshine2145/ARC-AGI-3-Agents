@@ -14,6 +14,7 @@ from .templates.random_agent import Random
 from .templates.reasoning_agent import ReasoningAgent
 from .templates.smolagents import SmolCodingAgent, SmolVisionAgent
 from .heuristic_agent import Heuristic  # noqa: F401
+from .auto_target_agent import AutoTarget  # noqa: F401
 
 load_dotenv()
 

@@ -1,0 +1,902 @@
+https://three.arcprize.org/api/games
+2026-04-04 13:00:27,485 | INFO | Game list: ['bp35-0a0ad940']
+\U0001f587 AgentOps: [34mYou're on the agentops free plan \U0001f914[0m
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\logging\__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+UnicodeEncodeError: 'gbk' codec can't encode character '\U0001f914' in position 66: illegal multibyte sequence
+Call stack:
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 131, in run_async_auth
+    asyncio.run(self._fetch_auth_async(api_key))
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\windows_events.py", line 322, in run_forever
+    super().run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 99, in _fetch_auth_async
+    response = await self.api.v3.fetch_auth_token(api_key)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\api\versions\v3.py", line 57, in fetch_auth_token
+    logger.info(
+Message: "You're on the agentops free plan \U0001f914"
+Arguments: ()
+2026-04-04 13:00:28 | INFO | Successfully fetched 25 environment(s) from API
+2026-04-04 13:00:28,481 | INFO | Successfully fetched 25 environment(s) from API
+***** MAKING SCORECARD
+{"card_id":"a3f79a9d-00ba-417f-8bb4-8690aae94a14"}
+
+{'card_id': 'a3f79a9d-00ba-417f-8bb4-8690aae94a14'}
+2026-04-04 13:00:29 | INFO | Created new scorecard: a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:00:29,167 | INFO | Created new scorecard: a3f79a9d-00ba-417f-8bb4-8690aae94a14
+***** MAKING ALL AGENTS with card id: a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:00:29 | INFO | Successfully fetched metadata for game bp35
+2026-04-04 13:00:29,795 | INFO | Successfully fetched metadata for game bp35
+2026-04-04 13:00:32 | INFO | Successfully reset game bp35-0a0ad940, guid=76185cdf-7621-49a0-a308-4d0ba352f158, scorecard_id=a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:00:32,610 | INFO | Successfully reset game bp35-0a0ad940, guid=76185cdf-7621-49a0-a308-4d0ba352f158, scorecard_id=a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:00:32,611 | INFO | created new recording for bp35-0a0ad940.autotarget.autotarget into recordings\bp35-0a0ad940.autotarget.autotarget.7c774420-c138-4705-a12c-121f6b8069bf.recording.jsonl
+\U0001f587 AgentOps: [34mSession Replay for bp35-0a0ad940.autotarget.autotarget trace: https://app.agentops.ai/sessions?trace_id=c0929d4131294a64b3a099ba7bcb9078[0m
+2026-04-04 13:00:33,495 | INFO | bp35-0a0ad940 - ACTION3: count 0, levels completed 0, avg fps 0.0)
+2026-04-04 13:00:34,409 | INFO | bp35-0a0ad940 - ACTION1: count 1, levels completed 0, avg fps 0.56)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: жд-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+2, init=0, final=2, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.031, score=0.516
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+2, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:35,813 | INFO | bp35-0a0ad940 - ACTION3: count 2, levels completed 0, avg fps 0.62)
+
+[AutoTarget] Color analysis (history_len=4):
+  0: жд-3, init=64, final=61, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+3, init=0, final=3, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.047, score=0.523
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+3, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:36,215 | INFO | bp35-0a0ad940 - ACTION2: count 3, levels completed 0, avg fps 0.83)
+
+[AutoTarget] Color analysis (history_len=5):
+  0: жд-4, init=64, final=60, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+4, init=0, final=4, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.062, score=0.531
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+4, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:37,495 | INFO | bp35-0a0ad940 - ACTION1: count 4, levels completed 0, avg fps 0.82)
+
+[AutoTarget] Color analysis (history_len=6):
+  0: жд-5, init=64, final=59, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+5, init=0, final=5, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.078, score=0.539
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+5, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:38,174 | INFO | bp35-0a0ad940 - ACTION3: count 5, levels completed 0, avg fps 0.9)
+
+[AutoTarget] Color analysis (history_len=7):
+  0: жд-6, init=64, final=58, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+6, init=0, final=6, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.094, score=0.547
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+6, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:38,819 | INFO | bp35-0a0ad940 - ACTION2: count 6, levels completed 0, avg fps 0.97)
+
+[AutoTarget] Color analysis (history_len=8):
+  0: жд-7, init=64, final=57, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+7, init=0, final=7, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.109, score=0.555
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+7, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:39,504 | INFO | bp35-0a0ad940 - ACTION4: count 7, levels completed 0, avg fps 1.02)
+
+[AutoTarget] Color analysis (history_len=9):
+  5: жд+73, init=1894, final=1967, dec_ratio=0.00, inc_ratio=0.12
+  10: жд-69, init=1805, final=1736, dec_ratio=0.12, inc_ratio=0.00
+  0: жд-8, init=64, final=56, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+8, init=0, final=8, dec_ratio=0.00, inc_ratio=1.00
+  3: жд-4, init=178, final=174, dec_ratio=0.12, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.125, score=0.562
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+8, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:40,144 | INFO | bp35-0a0ad940 - ACTION1: count 8, levels completed 0, avg fps 1.06)
+
+[AutoTarget] Color analysis (history_len=10):
+  10: жд-233, init=1805, final=1572, dec_ratio=0.22, inc_ratio=0.00
+  15: жд+202, init=0, final=202, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+51, init=1894, final=1945, dec_ratio=0.11, inc_ratio=0.11
+  3: жд-11, init=178, final=167, dec_ratio=0.22, inc_ratio=0.00
+  0: жд-9, init=64, final=55, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.141, score=0.570
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+202, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:41,105 | INFO | bp35-0a0ad940 - ACTION4: count 9, levels completed 0, avg fps 1.06)
+
+[AutoTarget] Color analysis (history_len=11):
+  10: жд-315, init=1805, final=1490, dec_ratio=0.30, inc_ratio=0.00
+  15: жд+287, init=0, final=287, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+53, init=1894, final=1947, dec_ratio=0.10, inc_ratio=0.20
+  3: жд-15, init=178, final=163, dec_ratio=0.30, inc_ratio=0.00
+  0: жд-10, init=64, final=54, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.156, score=0.578
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+287, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:42,238 | INFO | bp35-0a0ad940 - ACTION1: count 10, levels completed 0, avg fps 1.04)
+
+[AutoTarget] Color analysis (history_len=12):
+  15: жд+502, init=0, final=502, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-479, init=1805, final=1326, dec_ratio=0.36, inc_ratio=0.00
+  3: жд-22, init=178, final=156, dec_ratio=0.36, inc_ratio=0.00
+  0: жд-11, init=64, final=53, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+10, init=1894, final=1904, dec_ratio=0.18, inc_ratio=0.18
+  Candidate 0: trend=1.00, rel_change=0.172, score=0.586
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+502, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:43,234 | INFO | bp35-0a0ad940 - ACTION4: count 11, levels completed 0, avg fps 1.04)
+
+[AutoTarget] Color analysis (history_len=13):
+  15: жд+587, init=0, final=587, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-561, init=1805, final=1244, dec_ratio=0.42, inc_ratio=0.00
+  3: жд-26, init=178, final=152, dec_ratio=0.42, inc_ratio=0.00
+  0: жд-12, init=64, final=52, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+12, init=1894, final=1906, dec_ratio=0.17, inc_ratio=0.25
+  Candidate 0: trend=1.00, rel_change=0.188, score=0.594
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+587, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:43,924 | INFO | bp35-0a0ad940 - ACTION2: count 12, levels completed 0, avg fps 1.06)
+
+[AutoTarget] Color analysis (history_len=14):
+  15: жд+802, init=0, final=802, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-725, init=1805, final=1080, dec_ratio=0.46, inc_ratio=0.00
+  3: жд-33, init=178, final=145, dec_ratio=0.46, inc_ratio=0.00
+  5: жд-31, init=1894, final=1863, dec_ratio=0.23, inc_ratio=0.23
+  0: жд-13, init=64, final=51, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.203, score=0.602
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+802, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:44,591 | INFO | bp35-0a0ad940 - ACTION1: count 13, levels completed 0, avg fps 1.09)
+
+[AutoTarget] Color analysis (history_len=15):
+  15: жд+887, init=0, final=887, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-807, init=1805, final=998, dec_ratio=0.50, inc_ratio=0.00
+  3: жд-37, init=178, final=141, dec_ratio=0.50, inc_ratio=0.00
+  5: жд-29, init=1894, final=1865, dec_ratio=0.21, inc_ratio=0.29
+  0: жд-14, init=64, final=50, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.219, score=0.609
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+887, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:45,905 | INFO | bp35-0a0ad940 - ACTION2: count 14, levels completed 0, avg fps 1.05)
+
+[AutoTarget] Color analysis (history_len=16):
+  15: жд+1102, init=0, final=1102, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-960, init=1805, final=845, dec_ratio=0.53, inc_ratio=0.00
+  5: жд-80, init=1894, final=1814, dec_ratio=0.27, inc_ratio=0.27
+  3: жд-44, init=178, final=134, dec_ratio=0.53, inc_ratio=0.00
+  0: жд-15, init=64, final=49, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.234, score=0.617
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+1102, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:46,475 | INFO | bp35-0a0ad940 - ACTION2: count 15, levels completed 0, avg fps 1.08)
+2026-04-04 13:00:46,768 | INFO | bp35-0a0ad940 - RESET: count 16, levels completed 0, avg fps 1.13)
+2026-04-04 13:00:48,095 | INFO | bp35-0a0ad940 - ACTION1: count 17, levels completed 0, avg fps 1.1)
+2026-04-04 13:00:48,786 | INFO | bp35-0a0ad940 - ACTION1: count 18, levels completed 0, avg fps 1.11)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: жд-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+2, init=0, final=2, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.031, score=0.516
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+2, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:49,356 | INFO | bp35-0a0ad940 - ACTION1: count 19, levels completed 0, avg fps 1.14)
+
+[AutoTarget] Color analysis (history_len=4):
+  0: жд-3, init=64, final=61, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+3, init=0, final=3, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.047, score=0.523
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+3, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:50,199 | INFO | bp35-0a0ad940 - ACTION4: count 20, levels completed 0, avg fps 1.14)
+
+[AutoTarget] Color analysis (history_len=5):
+  0: жд-4, init=64, final=60, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+4, init=0, final=4, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.062, score=0.531
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+4, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:50,915 | INFO | bp35-0a0ad940 - ACTION3: count 21, levels completed 0, avg fps 1.15)
+
+[AutoTarget] Color analysis (history_len=6):
+  0: жд-5, init=64, final=59, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+5, init=0, final=5, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.078, score=0.539
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+5, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:52,236 | INFO | bp35-0a0ad940 - ACTION2: count 22, levels completed 0, avg fps 1.12)
+
+[AutoTarget] Color analysis (history_len=7):
+  0: жд-6, init=64, final=58, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+6, init=0, final=6, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.094, score=0.547
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+6, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:52,822 | INFO | bp35-0a0ad940 - ACTION1: count 23, levels completed 0, avg fps 1.14)
+
+[AutoTarget] Color analysis (history_len=8):
+  0: жд-7, init=64, final=57, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+7, init=0, final=7, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.109, score=0.555
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+7, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:53,642 | INFO | bp35-0a0ad940 - ACTION2: count 24, levels completed 0, avg fps 1.14)
+
+[AutoTarget] Color analysis (history_len=9):
+  5: жд+73, init=1894, final=1967, dec_ratio=0.00, inc_ratio=0.12
+  10: жд-69, init=1805, final=1736, dec_ratio=0.12, inc_ratio=0.00
+  0: жд-8, init=64, final=56, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+8, init=0, final=8, dec_ratio=0.00, inc_ratio=1.00
+  3: жд-4, init=178, final=174, dec_ratio=0.12, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.125, score=0.562
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+8, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:54,407 | INFO | bp35-0a0ad940 - ACTION3: count 25, levels completed 0, avg fps 1.15)
+
+[AutoTarget] Color analysis (history_len=10):
+  10: жд-233, init=1805, final=1572, dec_ratio=0.22, inc_ratio=0.00
+  15: жд+202, init=0, final=202, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+51, init=1894, final=1945, dec_ratio=0.11, inc_ratio=0.11
+  3: жд-11, init=178, final=167, dec_ratio=0.22, inc_ratio=0.00
+  0: жд-9, init=64, final=55, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.141, score=0.570
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+202, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:55,035 | INFO | bp35-0a0ad940 - ACTION4: count 26, levels completed 0, avg fps 1.16)
+
+[AutoTarget] Color analysis (history_len=11):
+  10: жд-315, init=1805, final=1490, dec_ratio=0.30, inc_ratio=0.00
+  15: жд+287, init=0, final=287, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+53, init=1894, final=1947, dec_ratio=0.10, inc_ratio=0.20
+  3: жд-15, init=178, final=163, dec_ratio=0.30, inc_ratio=0.00
+  0: жд-10, init=64, final=54, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.156, score=0.578
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+287, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:55,853 | INFO | bp35-0a0ad940 - ACTION1: count 27, levels completed 0, avg fps 1.16)
+
+[AutoTarget] Color analysis (history_len=12):
+  15: жд+502, init=0, final=502, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-479, init=1805, final=1326, dec_ratio=0.36, inc_ratio=0.00
+  3: жд-22, init=178, final=156, dec_ratio=0.36, inc_ratio=0.00
+  0: жд-11, init=64, final=53, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+10, init=1894, final=1904, dec_ratio=0.18, inc_ratio=0.18
+  Candidate 0: trend=1.00, rel_change=0.172, score=0.586
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+502, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:56,831 | INFO | bp35-0a0ad940 - ACTION4: count 28, levels completed 0, avg fps 1.16)
+
+[AutoTarget] Color analysis (history_len=13):
+  15: жд+587, init=0, final=587, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-561, init=1805, final=1244, dec_ratio=0.42, inc_ratio=0.00
+  3: жд-26, init=178, final=152, dec_ratio=0.42, inc_ratio=0.00
+  0: жд-12, init=64, final=52, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+12, init=1894, final=1906, dec_ratio=0.17, inc_ratio=0.25
+  Candidate 0: trend=1.00, rel_change=0.188, score=0.594
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+587, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:57,255 | INFO | bp35-0a0ad940 - ACTION2: count 29, levels completed 0, avg fps 1.18)
+
+[AutoTarget] Color analysis (history_len=14):
+  15: жд+802, init=0, final=802, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-725, init=1805, final=1080, dec_ratio=0.46, inc_ratio=0.00
+  3: жд-33, init=178, final=145, dec_ratio=0.46, inc_ratio=0.00
+  5: жд-31, init=1894, final=1863, dec_ratio=0.23, inc_ratio=0.23
+  0: жд-13, init=64, final=51, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.203, score=0.602
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+802, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:57,953 | INFO | bp35-0a0ad940 - ACTION1: count 30, levels completed 0, avg fps 1.18)
+
+[AutoTarget] Color analysis (history_len=15):
+  15: жд+887, init=0, final=887, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-807, init=1805, final=998, dec_ratio=0.50, inc_ratio=0.00
+  3: жд-37, init=178, final=141, dec_ratio=0.50, inc_ratio=0.00
+  5: жд-29, init=1894, final=1865, dec_ratio=0.21, inc_ratio=0.29
+  0: жд-14, init=64, final=50, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.219, score=0.609
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+887, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:58,275 | INFO | bp35-0a0ad940 - ACTION3: count 31, levels completed 0, avg fps 1.21)
+
+[AutoTarget] Color analysis (history_len=16):
+  15: жд+1102, init=0, final=1102, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-960, init=1805, final=845, dec_ratio=0.53, inc_ratio=0.00
+  5: жд-80, init=1894, final=1814, dec_ratio=0.27, inc_ratio=0.27
+  3: жд-44, init=178, final=134, dec_ratio=0.53, inc_ratio=0.00
+  0: жд-15, init=64, final=49, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.234, score=0.617
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+1102, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:00:58,911 | INFO | bp35-0a0ad940 - ACTION4: count 32, levels completed 0, avg fps 1.22)
+2026-04-04 13:00:59,742 | INFO | bp35-0a0ad940 - RESET: count 33, levels completed 0, avg fps 1.22)
+2026-04-04 13:01:00,377 | INFO | bp35-0a0ad940 - ACTION1: count 34, levels completed 0, avg fps 1.22)
+2026-04-04 13:01:01,020 | INFO | bp35-0a0ad940 - ACTION3: count 35, levels completed 0, avg fps 1.23)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: жд-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+2, init=0, final=2, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.031, score=0.516
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+2, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:02,425 | INFO | bp35-0a0ad940 - ACTION4: count 36, levels completed 0, avg fps 1.21)
+
+[AutoTarget] Color analysis (history_len=4):
+  0: жд-3, init=64, final=61, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+3, init=0, final=3, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.047, score=0.523
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+3, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:03,082 | INFO | bp35-0a0ad940 - ACTION3: count 37, levels completed 0, avg fps 1.21)
+
+[AutoTarget] Color analysis (history_len=5):
+  0: жд-4, init=64, final=60, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+4, init=0, final=4, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.062, score=0.531
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+4, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:03,760 | INFO | bp35-0a0ad940 - ACTION2: count 38, levels completed 0, avg fps 1.22)
+
+[AutoTarget] Color analysis (history_len=6):
+  0: жд-5, init=64, final=59, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+5, init=0, final=5, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.078, score=0.539
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+5, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:04,432 | INFO | bp35-0a0ad940 - ACTION1: count 39, levels completed 0, avg fps 1.23)
+
+[AutoTarget] Color analysis (history_len=7):
+  0: жд-6, init=64, final=58, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+6, init=0, final=6, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.094, score=0.547
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+6, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:05,067 | INFO | bp35-0a0ad940 - ACTION3: count 40, levels completed 0, avg fps 1.23)
+
+[AutoTarget] Color analysis (history_len=8):
+  0: жд-7, init=64, final=57, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+7, init=0, final=7, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.109, score=0.555
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+7, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:05,852 | INFO | bp35-0a0ad940 - ACTION3: count 41, levels completed 0, avg fps 1.23)
+
+[AutoTarget] Color analysis (history_len=9):
+  5: жд+73, init=1894, final=1967, dec_ratio=0.00, inc_ratio=0.12
+  10: жд-69, init=1805, final=1736, dec_ratio=0.12, inc_ratio=0.00
+  0: жд-8, init=64, final=56, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+8, init=0, final=8, dec_ratio=0.00, inc_ratio=1.00
+  3: жд-4, init=178, final=174, dec_ratio=0.12, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.125, score=0.562
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+8, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:07,047 | INFO | bp35-0a0ad940 - ACTION4: count 42, levels completed 0, avg fps 1.22)
+
+[AutoTarget] Color analysis (history_len=10):
+  10: жд-233, init=1805, final=1572, dec_ratio=0.22, inc_ratio=0.00
+  15: жд+202, init=0, final=202, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+51, init=1894, final=1945, dec_ratio=0.11, inc_ratio=0.11
+  3: жд-11, init=178, final=167, dec_ratio=0.22, inc_ratio=0.00
+  0: жд-9, init=64, final=55, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.141, score=0.570
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+202, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:07,474 | INFO | bp35-0a0ad940 - ACTION1: count 43, levels completed 0, avg fps 1.23)
+
+[AutoTarget] Color analysis (history_len=11):
+  10: жд-315, init=1805, final=1490, dec_ratio=0.30, inc_ratio=0.00
+  15: жд+287, init=0, final=287, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+53, init=1894, final=1947, dec_ratio=0.10, inc_ratio=0.20
+  3: жд-15, init=178, final=163, dec_ratio=0.30, inc_ratio=0.00
+  0: жд-10, init=64, final=54, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.156, score=0.578
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+287, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:07,859 | INFO | bp35-0a0ad940 - ACTION1: count 44, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=12):
+  15: жд+502, init=0, final=502, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-479, init=1805, final=1326, dec_ratio=0.36, inc_ratio=0.00
+  3: жд-22, init=178, final=156, dec_ratio=0.36, inc_ratio=0.00
+  0: жд-11, init=64, final=53, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+10, init=1894, final=1904, dec_ratio=0.18, inc_ratio=0.18
+  Candidate 0: trend=1.00, rel_change=0.172, score=0.586
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+502, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:08,745 | INFO | bp35-0a0ad940 - ACTION3: count 45, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=13):
+  15: жд+587, init=0, final=587, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-561, init=1805, final=1244, dec_ratio=0.42, inc_ratio=0.00
+  3: жд-26, init=178, final=152, dec_ratio=0.42, inc_ratio=0.00
+  0: жд-12, init=64, final=52, dec_ratio=1.00, inc_ratio=0.00
+  5: жд+12, init=1894, final=1906, dec_ratio=0.17, inc_ratio=0.25
+  Candidate 0: trend=1.00, rel_change=0.188, score=0.594
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+587, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:09,326 | INFO | bp35-0a0ad940 - ACTION2: count 46, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=14):
+  15: жд+802, init=0, final=802, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-725, init=1805, final=1080, dec_ratio=0.46, inc_ratio=0.00
+  3: жд-33, init=178, final=145, dec_ratio=0.46, inc_ratio=0.00
+  5: жд-31, init=1894, final=1863, dec_ratio=0.23, inc_ratio=0.23
+  0: жд-13, init=64, final=51, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.203, score=0.602
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+802, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:10,005 | INFO | bp35-0a0ad940 - ACTION2: count 47, levels completed 0, avg fps 1.26)
+
+[AutoTarget] Color analysis (history_len=15):
+  15: жд+887, init=0, final=887, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-807, init=1805, final=998, dec_ratio=0.50, inc_ratio=0.00
+  3: жд-37, init=178, final=141, dec_ratio=0.50, inc_ratio=0.00
+  5: жд-29, init=1894, final=1865, dec_ratio=0.21, inc_ratio=0.29
+  0: жд-14, init=64, final=50, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.219, score=0.609
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+887, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:10,637 | INFO | bp35-0a0ad940 - ACTION3: count 48, levels completed 0, avg fps 1.26)
+
+[AutoTarget] Color analysis (history_len=16):
+  15: жд+1102, init=0, final=1102, dec_ratio=0.00, inc_ratio=1.00
+  10: жд-960, init=1805, final=845, dec_ratio=0.53, inc_ratio=0.00
+  5: жд-80, init=1894, final=1814, dec_ratio=0.27, inc_ratio=0.27
+  3: жд-44, init=178, final=134, dec_ratio=0.53, inc_ratio=0.00
+  0: жд-15, init=64, final=49, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.234, score=0.617
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+1102, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:11,571 | INFO | bp35-0a0ad940 - ACTION1: count 49, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:12,343 | INFO | bp35-0a0ad940 - RESET: count 50, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:12,976 | INFO | bp35-0a0ad940 - ACTION4: count 51, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:13,632 | INFO | bp35-0a0ad940 - ACTION4: count 52, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: жд-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+2, init=0, final=2, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.031, score=0.516
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+2, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:14,466 | INFO | bp35-0a0ad940 - ACTION4: count 53, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=4):
+  0: жд-3, init=64, final=61, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+3, init=0, final=3, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.047, score=0.523
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+3, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:15,916 | INFO | bp35-0a0ad940 - ACTION4: count 54, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=5):
+  0: жд-4, init=64, final=60, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+4, init=0, final=4, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.062, score=0.531
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+4, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:16,577 | INFO | bp35-0a0ad940 - ACTION3: count 55, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=6):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.20, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.20
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.20
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.20
+  0: жд-5, init=64, final=59, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.078, score=0.539
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+5, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:17,157 | INFO | bp35-0a0ad940 - ACTION4: count 56, levels completed 0, avg fps 1.26)
+
+[AutoTarget] Color analysis (history_len=7):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.17, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.17
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.17
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.17
+  0: жд-6, init=64, final=58, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.094, score=0.547
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+6, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:17,817 | INFO | bp35-0a0ad940 - ACTION4: count 57, levels completed 0, avg fps 1.26)
+
+[AutoTarget] Color analysis (history_len=8):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.14, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.14
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.14
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.14
+  0: жд-7, init=64, final=57, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.109, score=0.555
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+7, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:18,294 | INFO | bp35-0a0ad940 - ACTION4: count 58, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=9):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.12, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.12
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.12
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.12
+  0: жд-8, init=64, final=56, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.125, score=0.562
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+8, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:19,225 | INFO | bp35-0a0ad940 - ACTION2: count 59, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=10):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.11, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.11
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.11
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.11
+  0: жд-9, init=64, final=55, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.141, score=0.570
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+9, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:19,807 | INFO | bp35-0a0ad940 - ACTION4: count 60, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=11):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.10, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.10
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.10
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.10
+  0: жд-10, init=64, final=54, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.156, score=0.578
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+10, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:20,666 | INFO | bp35-0a0ad940 - ACTION2: count 61, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=12):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.09, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.09
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.09
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.09
+  0: жд-11, init=64, final=53, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.172, score=0.586
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+11, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:21,337 | INFO | bp35-0a0ad940 - ACTION2: count 62, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=13):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.08, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.08
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.08
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.08
+  0: жд-12, init=64, final=52, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.188, score=0.594
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+12, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:22,298 | INFO | bp35-0a0ad940 - ACTION1: count 63, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=14):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.08, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.08
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.08
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.08
+  0: жд-13, init=64, final=51, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.203, score=0.602
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+13, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:22,976 | INFO | bp35-0a0ad940 - ACTION2: count 64, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=15):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.07, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.07
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.07
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.07
+  0: жд-14, init=64, final=50, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.219, score=0.609
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+14, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:23,835 | INFO | bp35-0a0ad940 - ACTION4: count 65, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=16):
+  10: жд-377, init=1805, final=1428, dec_ratio=0.07, inc_ratio=0.00
+  5: жд+215, init=1894, final=2109, dec_ratio=0.00, inc_ratio=0.07
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.07
+  3: жд+36, init=178, final=214, dec_ratio=0.00, inc_ratio=0.07
+  0: жд-15, init=64, final=49, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.234, score=0.617
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+15, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:24,496 | INFO | bp35-0a0ad940 - ACTION4: count 66, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=17):
+  10: жд-446, init=1805, final=1359, dec_ratio=0.12, inc_ratio=0.00
+  5: жд+288, init=1894, final=2182, dec_ratio=0.00, inc_ratio=0.12
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.06
+  3: жд+32, init=178, final=210, dec_ratio=0.06, inc_ratio=0.06
+  0: жд-16, init=64, final=48, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.250, score=0.625
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+16, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:25,516 | INFO | bp35-0a0ad940 - ACTION3: count 67, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=18):
+  10: жд-610, init=1805, final=1195, dec_ratio=0.18, inc_ratio=0.00
+  5: жд+266, init=1894, final=2160, dec_ratio=0.06, inc_ratio=0.12
+  15: жд+210, init=0, final=210, dec_ratio=0.00, inc_ratio=1.00
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.06
+  3: жд+25, init=178, final=203, dec_ratio=0.12, inc_ratio=0.06
+  Candidate 0: trend=1.00, rel_change=0.266, score=0.633
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+210, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:26,206 | INFO | bp35-0a0ad940 - ACTION1: count 68, levels completed 0, avg fps 1.27)
+
+[AutoTarget] Color analysis (history_len=19):
+  10: жд-692, init=1805, final=1113, dec_ratio=0.22, inc_ratio=0.00
+  15: жд+295, init=0, final=295, dec_ratio=0.00, inc_ratio=1.00
+  5: жд+268, init=1894, final=2162, dec_ratio=0.06, inc_ratio=0.17
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.06
+  3: жд+21, init=178, final=199, dec_ratio=0.17, inc_ratio=0.06
+  Candidate 0: trend=1.00, rel_change=0.281, score=0.641
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+295, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:27,233 | INFO | bp35-0a0ad940 - ACTION3: count 69, levels completed 0, avg fps 1.26)
+
+[AutoTarget] Color analysis (history_len=20):
+  10: жд-724, init=1805, final=1081, dec_ratio=0.26, inc_ratio=0.00
+  15: жд+510, init=0, final=510, dec_ratio=0.00, inc_ratio=1.00
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.05
+  5: жд+105, init=1894, final=1999, dec_ratio=0.11, inc_ratio=0.16
+  0: жд-19, init=64, final=45, dec_ratio=1.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.297, score=0.648
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+510, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:28,514 | INFO | bp35-0a0ad940 - ACTION1: count 70, levels completed 0, avg fps 1.25)
+2026-04-04 13:01:28,786 | INFO | bp35-0a0ad940 - ACTION2: count 71, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:29,642 | INFO | bp35-0a0ad940 - ACTION2: count 72, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:30,288 | INFO | bp35-0a0ad940 - ACTION2: count 73, levels completed 0, avg fps 1.27)
+2026-04-04 13:01:31,853 | INFO | bp35-0a0ad940 - ACTION2: count 74, levels completed 0, avg fps 1.25)
+2026-04-04 13:01:32,207 | INFO | bp35-0a0ad940 - RESET: count 75, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:32,868 | INFO | bp35-0a0ad940 - ACTION3: count 76, levels completed 0, avg fps 1.26)
+2026-04-04 13:01:34,195 | INFO | bp35-0a0ad940 - ACTION4: count 77, levels completed 0, avg fps 1.25)
+
+[AutoTarget] Color analysis (history_len=3):
+  0: жд-2, init=64, final=62, dec_ratio=1.00, inc_ratio=0.00
+  15: жд+2, init=0, final=2, dec_ratio=0.00, inc_ratio=1.00
+  3: жд+0, init=178, final=178, dec_ratio=0.00, inc_ratio=0.00
+  5: жд+0, init=1894, final=1894, dec_ratio=0.00, inc_ratio=0.00
+  9: жд+0, init=6, final=6, dec_ratio=0.00, inc_ratio=0.00
+  Candidate 0: trend=1.00, rel_change=0.031, score=0.516
+  Candidate 15: trend=1.00, rel_change=1.000, score=1.000
+[AutoTarget] Detected target (weighted): 15 (score=1.000, trend=1.00, жд+2, rel=1.000)
+[AutoTarget] Detected target color: 15
+2026-04-04 13:01:35,078 | INFO | bp35-0a0ad940 - ACTION4: count 78, levels completed 0, avg fps 1.25)
+2026-04-04 13:01:35,078 | INFO | recording for bp35-0a0ad940.autotarget.autotarget is available in recordings\bp35-0a0ad940.autotarget.autotarget.7c774420-c138-4705-a12c-121f6b8069bf.recording.jsonl
+2026-04-04 13:01:35,078 | INFO | Finishing: agent took 79 actions, took 62.46 seconds (1.26 average fps)
+\U0001f587 AgentOps: [34mSession Replay for bp35-0a0ad940.autotarget.autotarget.session trace: https://app.agentops.ai/sessions?trace_id=c0929d4131294a64b3a099ba7bcb9078[0m
+2026-04-04 13:01:36 | INFO | Closed scorecard: a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:01:36,910 | INFO | Closed scorecard: a3f79a9d-00ba-417f-8bb4-8690aae94a14
+2026-04-04 13:01:36,910 | INFO | --- FINAL SCORECARD REPORT ---
+2026-04-04 13:01:36,911 | INFO | {
+  "source_url": null,
+  "tags": [
+    "agent",
+    "autotarget"
+  ],
+  "opaque": null,
+  "card_id": "a3f79a9d-00ba-417f-8bb4-8690aae94a14",
+  "api_key": null,
+  "score": 0.0,
+  "environments": [
+    {
+      "id": "bp35-0a0ad940",
+      "runs": [
+        {
+          "id": null,
+          "guid": "76185cdf-7621-49a0-a308-4d0ba352f158",
+          "score": 0.0,
+          "levels_completed": 0,
+          "actions": 79,
+          "resets": 4,
+          "state": "GAME_OVER",
+          "completed": false,
+          "level_scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            79,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            15,
+            72,
+            36,
+            31,
+            31,
+            48,
+            86,
+            155,
+            163
+          ],
+          "number_of_levels": null,
+          "number_of_environments": 0,
+          "message": null
+        }
+      ],
+      "score": 0.0,
+      "actions": 79,
+      "levels_completed": 0,
+      "completed": false,
+      "level_count": 9,
+      "resets": 4
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "keyboard_click",
+      "guid": null,
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 79,
+      "resets": null,
+      "state": null,
+      "completed": null,
+      "level_scores": null,
+      "level_actions": null,
+      "level_baseline_actions": null,
+      "number_of_levels": 9,
+      "number_of_environments": 1,
+      "message": null
+    }
+  ],
+  "total_environments_completed": 0,
+  "total_environments": 1,
+  "total_levels_completed": 0,
+  "total_levels": 9,
+  "total_actions": 79
+}
+2026-04-04 13:01:36,911 | INFO | View your scorecard online: https://three.arcprize.org/scorecards/a3f79a9d-00ba-417f-8bb4-8690aae94a14

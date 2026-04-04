@@ -1,0 +1,19 @@
+Using 30 frames for detection
+
+Top changed values:
+  10: жд-377, init=1805, final=1428, dec_r=0.52, inc_r=0.07
+  5: жд+215, init=1894, final=2109, dec_r=0.31, inc_r=0.28
+  14: жд+126, init=147, final=273, dec_r=0.03, inc_r=0.07
+  3: жд+36, init=178, final=214, dec_r=0.48, inc_r=0.10
+  0: жд-6, init=63, final=57, dec_r=0.97, inc_r=0.03
+  15: жд+6, init=1, final=7, dec_r=0.07, inc_r=0.93
+  9: жд+0, init=6, final=6, dec_r=0.10, inc_r=0.07
+  11: жд+0, init=2, final=2, dec_r=0.07, inc_r=0.03
+
+Weighted scoring:
+  0: score=0.494, trend=0.97, жд-6
+  15: score=0.480, trend=0.93, жд+6
+Traceback (most recent call last):
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\validate_new_detection.py", line 75, in <module>
+    print(f"\n\u2705 Detected target: {result}")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2705' in position 2: illegal multibyte sequence

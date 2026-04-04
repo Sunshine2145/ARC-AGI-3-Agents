@@ -1,0 +1,231 @@
+https://three.arcprize.org/api/games
+2026-04-03 23:40:25,707 | INFO | Game list: ['bp35-0a0ad940']
+2026-04-03 23:40:26 | INFO | Successfully fetched 25 environment(s) from API
+2026-04-03 23:40:26,423 | INFO | Successfully fetched 25 environment(s) from API
+***** MAKING SCORECARD
+{"card_id":"6cecafd4-ee35-46d9-a035-5e961121b985"}
+
+{'card_id': '6cecafd4-ee35-46d9-a035-5e961121b985'}
+2026-04-03 23:40:27 | INFO | Created new scorecard: 6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:40:27,168 | INFO | Created new scorecard: 6cecafd4-ee35-46d9-a035-5e961121b985
+***** MAKING ALL AGENTS with card id: 6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:40:27 | INFO | Successfully fetched metadata for game bp35
+2026-04-03 23:40:27,873 | INFO | Successfully fetched metadata for game bp35
+2026-04-03 23:40:28 | INFO | Successfully reset game bp35-0a0ad940, guid=46f9f641-fbe2-4057-8333-3bde23415a2f, scorecard_id=6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:40:28,635 | INFO | Successfully reset game bp35-0a0ad940, guid=46f9f641-fbe2-4057-8333-3bde23415a2f, scorecard_id=6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:40:28,636 | INFO | created new recording for bp35-0a0ad940.heuristic.heuristic into recordings\bp35-0a0ad940.heuristic.heuristic.1883ae90-3e5a-4dab-9ddc-3ae90eab3986.recording.jsonl
+2026-04-03 23:40:29,223 | INFO | bp35-0a0ad940 - ACTION2: count 0, levels completed 0, avg fps 0.0)
+2026-04-03 23:40:29,596 | INFO | bp35-0a0ad940 - ACTION2: count 1, levels completed 0, avg fps 1.05)
+2026-04-03 23:40:29,940 | INFO | bp35-0a0ad940 - ACTION2: count 2, levels completed 0, avg fps 1.54)
+2026-04-03 23:40:30,310 | INFO | bp35-0a0ad940 - ACTION2: count 3, levels completed 0, avg fps 1.8)
+2026-04-03 23:40:30,648 | INFO | bp35-0a0ad940 - ACTION2: count 4, levels completed 0, avg fps 1.99)
+2026-04-03 23:40:31,483 | INFO | bp35-0a0ad940 - ACTION2: count 5, levels completed 0, avg fps 1.76)
+2026-04-03 23:40:31,802 | INFO | bp35-0a0ad940 - ACTION2: count 6, levels completed 0, avg fps 1.9)
+2026-04-03 23:40:32,788 | INFO | bp35-0a0ad940 - ACTION2: count 7, levels completed 0, avg fps 1.69)
+2026-04-03 23:40:33,604 | INFO | bp35-0a0ad940 - ACTION4: count 8, levels completed 0, avg fps 1.61)
+2026-04-03 23:40:33,988 | INFO | bp35-0a0ad940 - ACTION1: count 9, levels completed 0, avg fps 1.68)
+2026-04-03 23:40:34,724 | INFO | bp35-0a0ad940 - ACTION3: count 10, levels completed 0, avg fps 1.64)
+2026-04-03 23:40:35,497 | INFO | bp35-0a0ad940 - ACTION2: count 11, levels completed 0, avg fps 1.6)
+2026-04-03 23:40:35,811 | INFO | bp35-0a0ad940 - ACTION3: count 12, levels completed 0, avg fps 1.67)
+2026-04-03 23:40:36,606 | INFO | bp35-0a0ad940 - ACTION2: count 13, levels completed 0, avg fps 1.63)
+2026-04-03 23:40:36,920 | INFO | bp35-0a0ad940 - ACTION3: count 14, levels completed 0, avg fps 1.69)
+2026-04-03 23:40:37,658 | INFO | bp35-0a0ad940 - ACTION1: count 15, levels completed 0, avg fps 1.66)
+2026-04-03 23:40:38,013 | INFO | bp35-0a0ad940 - RESET: count 16, levels completed 0, avg fps 1.71)
+2026-04-03 23:40:38,771 | INFO | bp35-0a0ad940 - ACTION4: count 17, levels completed 0, avg fps 1.68)
+2026-04-03 23:40:39,223 | INFO | bp35-0a0ad940 - ACTION3: count 18, levels completed 0, avg fps 1.7)
+2026-04-03 23:40:39,607 | INFO | bp35-0a0ad940 - ACTION3: count 19, levels completed 0, avg fps 1.73)
+2026-04-03 23:40:40,041 | INFO | bp35-0a0ad940 - ACTION4: count 20, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:40,764 | INFO | bp35-0a0ad940 - ACTION2: count 21, levels completed 0, avg fps 1.73)
+2026-04-03 23:40:41,178 | INFO | bp35-0a0ad940 - ACTION2: count 22, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:41,933 | INFO | bp35-0a0ad940 - ACTION3: count 23, levels completed 0, avg fps 1.73)
+2026-04-03 23:40:43,028 | INFO | bp35-0a0ad940 - ACTION2: count 24, levels completed 0, avg fps 1.67)
+2026-04-03 23:40:43,356 | INFO | bp35-0a0ad940 - ACTION1: count 25, levels completed 0, avg fps 1.7)
+2026-04-03 23:40:44,064 | INFO | bp35-0a0ad940 - ACTION3: count 26, levels completed 0, avg fps 1.69)
+2026-04-03 23:40:44,381 | INFO | bp35-0a0ad940 - ACTION2: count 27, levels completed 0, avg fps 1.72)
+2026-04-03 23:40:45,028 | INFO | bp35-0a0ad940 - ACTION3: count 28, levels completed 0, avg fps 1.71)
+2026-04-03 23:40:45,515 | INFO | bp35-0a0ad940 - ACTION4: count 29, levels completed 0, avg fps 1.72)
+2026-04-03 23:40:45,902 | INFO | bp35-0a0ad940 - ACTION1: count 30, levels completed 0, avg fps 1.74)
+2026-04-03 23:40:46,217 | INFO | bp35-0a0ad940 - ACTION1: count 31, levels completed 0, avg fps 1.76)
+2026-04-03 23:40:46,935 | INFO | bp35-0a0ad940 - ACTION2: count 32, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:47,224 | INFO | bp35-0a0ad940 - RESET: count 33, levels completed 0, avg fps 1.78)
+2026-04-03 23:40:48,054 | INFO | bp35-0a0ad940 - ACTION4: count 34, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:48,430 | INFO | bp35-0a0ad940 - ACTION1: count 35, levels completed 0, avg fps 1.77)
+2026-04-03 23:40:49,192 | INFO | bp35-0a0ad940 - ACTION3: count 36, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:50,088 | INFO | bp35-0a0ad940 - ACTION3: count 37, levels completed 0, avg fps 1.72)
+2026-04-03 23:40:50,400 | INFO | bp35-0a0ad940 - ACTION1: count 38, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:51,048 | INFO | bp35-0a0ad940 - ACTION4: count 39, levels completed 0, avg fps 1.74)
+2026-04-03 23:40:51,488 | INFO | bp35-0a0ad940 - ACTION1: count 40, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:52,180 | INFO | bp35-0a0ad940 - ACTION1: count 41, levels completed 0, avg fps 1.74)
+2026-04-03 23:40:52,493 | INFO | bp35-0a0ad940 - ACTION3: count 42, levels completed 0, avg fps 1.76)
+2026-04-03 23:40:53,141 | INFO | bp35-0a0ad940 - ACTION2: count 43, levels completed 0, avg fps 1.76)
+2026-04-03 23:40:53,522 | INFO | bp35-0a0ad940 - ACTION3: count 44, levels completed 0, avg fps 1.77)
+2026-04-03 23:40:54,148 | INFO | bp35-0a0ad940 - ACTION1: count 45, levels completed 0, avg fps 1.76)
+2026-04-03 23:40:54,468 | INFO | bp35-0a0ad940 - ACTION2: count 46, levels completed 0, avg fps 1.78)
+2026-04-03 23:40:55,456 | INFO | bp35-0a0ad940 - ACTION4: count 47, levels completed 0, avg fps 1.75)
+2026-04-03 23:40:55,835 | INFO | bp35-0a0ad940 - ACTION3: count 48, levels completed 0, avg fps 1.77)
+2026-04-03 23:40:56,264 | INFO | bp35-0a0ad940 - ACTION3: count 49, levels completed 0, avg fps 1.77)
+2026-04-03 23:40:56,618 | INFO | bp35-0a0ad940 - RESET: count 50, levels completed 0, avg fps 1.79)
+2026-04-03 23:40:57,269 | INFO | bp35-0a0ad940 - ACTION2: count 51, levels completed 0, avg fps 1.78)
+2026-04-03 23:40:57,609 | INFO | bp35-0a0ad940 - ACTION2: count 52, levels completed 0, avg fps 1.79)
+2026-04-03 23:40:58,240 | INFO | bp35-0a0ad940 - ACTION3: count 53, levels completed 0, avg fps 1.79)
+2026-04-03 23:40:58,579 | INFO | bp35-0a0ad940 - ACTION2: count 54, levels completed 0, avg fps 1.8)
+2026-04-03 23:40:59,379 | INFO | bp35-0a0ad940 - ACTION3: count 55, levels completed 0, avg fps 1.79)
+2026-04-03 23:40:59,720 | INFO | bp35-0a0ad940 - ACTION1: count 56, levels completed 0, avg fps 1.8)
+2026-04-03 23:41:00,302 | INFO | bp35-0a0ad940 - ACTION2: count 57, levels completed 0, avg fps 1.8)
+2026-04-03 23:41:00,641 | INFO | bp35-0a0ad940 - ACTION2: count 58, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:01,415 | INFO | bp35-0a0ad940 - ACTION1: count 59, levels completed 0, avg fps 1.8)
+2026-04-03 23:41:01,782 | INFO | bp35-0a0ad940 - ACTION4: count 60, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:02,418 | INFO | bp35-0a0ad940 - ACTION1: count 61, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:02,827 | INFO | bp35-0a0ad940 - ACTION2: count 62, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:03,485 | INFO | bp35-0a0ad940 - ACTION3: count 63, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:03,897 | INFO | bp35-0a0ad940 - ACTION1: count 64, levels completed 0, avg fps 1.82)
+2026-04-03 23:41:04,459 | INFO | bp35-0a0ad940 - ACTION2: count 65, levels completed 0, avg fps 1.81)
+2026-04-03 23:41:04,800 | INFO | bp35-0a0ad940 - ACTION2: count 66, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:05,349 | INFO | bp35-0a0ad940 - RESET: count 67, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:05,780 | INFO | bp35-0a0ad940 - ACTION4: count 68, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:06,430 | INFO | bp35-0a0ad940 - ACTION3: count 69, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:06,794 | INFO | bp35-0a0ad940 - ACTION1: count 70, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:07,435 | INFO | bp35-0a0ad940 - ACTION3: count 71, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:07,866 | INFO | bp35-0a0ad940 - ACTION4: count 72, levels completed 0, avg fps 1.84)
+2026-04-03 23:41:08,528 | INFO | bp35-0a0ad940 - ACTION4: count 73, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:08,892 | INFO | bp35-0a0ad940 - ACTION2: count 74, levels completed 0, avg fps 1.84)
+2026-04-03 23:41:09,546 | INFO | bp35-0a0ad940 - ACTION3: count 75, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:09,852 | INFO | bp35-0a0ad940 - ACTION1: count 76, levels completed 0, avg fps 1.84)
+2026-04-03 23:41:10,751 | INFO | bp35-0a0ad940 - ACTION4: count 77, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:11,193 | INFO | bp35-0a0ad940 - ACTION2: count 78, levels completed 0, avg fps 1.83)
+2026-04-03 23:41:11,193 | INFO | recording for bp35-0a0ad940.heuristic.heuristic is available in recordings\bp35-0a0ad940.heuristic.heuristic.1883ae90-3e5a-4dab-9ddc-3ae90eab3986.recording.jsonl
+2026-04-03 23:41:11,193 | INFO | Finishing: agent took 79 actions, took 42.55 seconds (1.86 average fps)
+2026-04-03 23:41:12 | INFO | Closed scorecard: 6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:41:12,931 | INFO | Closed scorecard: 6cecafd4-ee35-46d9-a035-5e961121b985
+2026-04-03 23:41:12,931 | INFO | --- FINAL SCORECARD REPORT ---
+2026-04-03 23:41:12,932 | INFO | {
+  "source_url": null,
+  "tags": [
+    "agent",
+    "heuristic"
+  ],
+  "opaque": null,
+  "card_id": "6cecafd4-ee35-46d9-a035-5e961121b985",
+  "api_key": null,
+  "score": 0.0,
+  "environments": [
+    {
+      "id": "bp35-0a0ad940",
+      "runs": [
+        {
+          "id": null,
+          "guid": "46f9f641-fbe2-4057-8333-3bde23415a2f",
+          "score": 0.0,
+          "levels_completed": 0,
+          "actions": 79,
+          "resets": 4,
+          "state": "GAME_OVER",
+          "completed": false,
+          "level_scores": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "level_actions": [
+            79,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "level_baseline_actions": [
+            15,
+            72,
+            36,
+            31,
+            31,
+            48,
+            86,
+            155,
+            163
+          ],
+          "number_of_levels": null,
+          "number_of_environments": 0,
+          "message": null
+        }
+      ],
+      "score": 0.0,
+      "actions": 79,
+      "levels_completed": 0,
+      "completed": false,
+      "level_count": 9,
+      "resets": 4
+    }
+  ],
+  "tags_scores": [
+    {
+      "id": "keyboard_click",
+      "guid": null,
+      "score": 0.0,
+      "levels_completed": 0,
+      "actions": 79,
+      "resets": null,
+      "state": null,
+      "completed": null,
+      "level_scores": null,
+      "level_actions": null,
+      "level_baseline_actions": null,
+      "number_of_levels": 9,
+      "number_of_environments": 1,
+      "message": null
+    }
+  ],
+  "total_environments_completed": 0,
+  "total_environments": 1,
+  "total_levels_completed": 0,
+  "total_levels": 9,
+  "total_actions": 79
+}
+2026-04-03 23:41:12,932 | INFO | View your scorecard online: https://three.arcprize.org/scorecards/6cecafd4-ee35-46d9-a035-5e961121b985
+\U0001f587 AgentOps: [34mYou're on the agentops free plan \U0001f914[0m
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\logging\__init__.py", line 1163, in emit
+    stream.write(msg + self.terminator)
+UnicodeEncodeError: 'gbk' codec can't encode character '\U0001f914' in position 66: illegal multibyte sequence
+Call stack:
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1032, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 131, in run_async_auth
+    asyncio.run(self._fetch_auth_async(api_key))
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 678, in run_until_complete
+    self.run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\windows_events.py", line 322, in run_forever
+    super().run_forever()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 645, in run_forever
+    self._run_once()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\base_events.py", line 1999, in _run_once
+    handle._run()
+  File "C:\Users\pc\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\client.py", line 99, in _fetch_auth_async
+    response = await self.api.v3.fetch_auth_token(api_key)
+  File "C:\Users\pc\.openclaw\workspace\research\kaggle\competitions\arc-agi-3\data\ARC-AGI-3-Agents\.venv\Lib\site-packages\agentops\client\api\versions\v3.py", line 57, in fetch_auth_token
+    logger.info(
+Message: "You're on the agentops free plan \U0001f914"
+Arguments: ()
+\U0001f587 AgentOps: [34mSession Replay for bp35-0a0ad940.heuristic.heuristic trace: https://app.agentops.ai/sessions?trace_id=31bf545a3c1f65eaf29fdc0c79b9dd58[0m
+\U0001f587 AgentOps: [34mSession Replay for bp35-0a0ad940.heuristic.heuristic.session trace: https://app.agentops.ai/sessions?trace_id=31bf545a3c1f65eaf29fdc0c79b9dd58[0m

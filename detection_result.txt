@@ -1,0 +1,13 @@
+Detected target: 0
+Expected: 15
+Success: False
+
+Details:
+  10: жд-932, init=1805, final=873, dec_ratio=0.63, inc_ratio=0.05
+  15: жд+892, init=1, final=893, dec_ratio=0.05, inc_ratio=0.95
+  14: жд+126, init=147, final=273, dec_ratio=0.00, inc_ratio=0.05
+  5: жд-48, init=1894, final=1846, dec_ratio=0.37, inc_ratio=0.32
+  0: жд-19, init=63, final=44, dec_ratio=1.00, inc_ratio=0.00
+  3: жд-19, init=178, final=159, dec_ratio=0.63, inc_ratio=0.05
+  9: жд+0, init=6, final=6, dec_ratio=0.05, inc_ratio=0.05
+  11: жд+0, init=2, final=2, dec_ratio=0.00, inc_ratio=0.00

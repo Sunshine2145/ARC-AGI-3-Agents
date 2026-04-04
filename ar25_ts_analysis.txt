@@ -1,0 +1,31 @@
+Valid frames: 79
+
+Initial counts (frame 0):
+  5: 104
+  11: 108
+
+Final counts (last valid frame):
+  5: 129
+  11: 83
+
+Absolute changes:
+  5 жд = 25
+  11 жд = -25
+
+Relative changes (жд/init):
+  5 rel = 0.2404
+  11 rel = -0.2315
+
+Monotonicity:
+  5 increasing steps: 25/78
+  11 decreasing steps: 25/78
+
+Relative gap over increasing window sizes:
+N, rel_5, rel_11, gap (11-5)
+10, 0.0865, -0.0833, -0.1699
+20, 0.1827, -0.1759, -0.3586
+30, 0.2404, -0.2315, -0.4719
+40, 0.2404, -0.2315, -0.4719
+50, 0.2404, -0.2315, -0.4719
+60, 0.2404, -0.2315, -0.4719
+70, 0.2404, -0.2315, -0.4719

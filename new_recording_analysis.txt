@@ -1,0 +1,5 @@
+Detection using first 30 frames:
+Detected: 15
+Expected: 15
+  15: score=0.983, trend=0.97, Δ+801, rel=1.000
+  0: score=0.578, trend=0.97, Δ-12, rel=0.190
